@@ -1,0 +1,26 @@
+
+  143  cd /d/git
+  144  ls -al
+  145  mkdir homework12
+  146  cd homework12/
+  147  git clone git@github.com:MarynaFix/homework12.git
+  148  ls -al
+  149  cd homework12/
+  150  git checkout -b feature
+  151  date >> README.md 
+  152  cat .gitignore 
+  153  nano README.md 
+  154  git add .
+  155  git commit -m "Add date and name in README.md"
+  156  echo "# ignore" >> .gitignore
+  157  git add .gitignore
+  158  git commit -m "Add update in .gitignore"
+  159  git push -u origin feature
+  160  git commit --amend -m "Add update in .gitignore ammend"
+  161  git checkout main
+  162  git merge feature 
+  163  git checkout feature
+  164  git push --force
+  165  git checkout main
+  166  git merge feature 
+  167  history > history.txt 
